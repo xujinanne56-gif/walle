@@ -1,0 +1,11 @@
+[project]
+name = "walle-gateway"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["walle-shared"]
+
+[tool.uv.sources]
+walle-shared = { path = "../shared", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]

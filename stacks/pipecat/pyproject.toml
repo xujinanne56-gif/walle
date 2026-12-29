@@ -1,0 +1,17 @@
+[project]
+name = "walle-pipecat"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "walle-shared",
+  "pipecat-ai[webrtc]==0.0.108",
+  "onnxruntime<=1.23.2",
+  "aiortc>=1.10,<2",
+]
+
+[tool.uv]
+environments = ["sys_platform == 'darwin' and platform_machine == 'x86_64'"]
+required-environments = ["sys_platform == 'darwin' and platform_machine == 'x86_64'"]
+
+[tool.uv.sources]
+walle-shared = { path = "../../shared", editable = true }

@@ -1,0 +1,9 @@
+{
+  "slots":{"A":"pipecat","B":"livekit"},
+  "versions":{"pipecat":"0.0.108","livekit":"1.9.7"},
+  "models":{"asr":"qwen3-asr-flash-realtime","llm":"qwen4-35b-a3b","tts":"qwen-audio-3.1-tts-flash"},
+  "voice":"longanhuan_v3.1","persona":"companion-v1","preset":"companion",
+  "presets":["companion","fast_qa"],"pcm_hz":[16000,24000],"pcm":"mono-s16le","frame_ms":20,
+  "device":"Intel MacBook Pro 16,1","mobile":"iPhone Safari untested",
+  "region":"cn-beijing","cloud_server":false,"B_status":"blocked_no_local_server"
+}

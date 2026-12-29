@@ -1,0 +1,67 @@
+{
+  "checked_at": 1798515323,
+  "suite": "cascade",
+  "results": {
+    "tts": {
+      "model": "qwen-audio-3.1-tts-flash",
+      "code": "OK",
+      "weak": {
+        "ref": "d042607dd6",
+        "started": true,
+        "writes": 2,
+        "finish_sent": true,
+        "metadata": 7,
+        "binary": 5,
+        "first_ms": 340,
+        "finished": true,
+        "samples": 39600,
+        "peak": 17071,
+        "duration_ms": 1650.0
+      },
+      "ref": "b865570063",
+      "started": true,
+      "writes": 2,
+      "finish_sent": true,
+      "metadata": 11,
+      "binary": 7,
+      "first_ms": 480,
+      "finished": true,
+      "samples": 53040,
+      "peak": 24415,
+      "duration_ms": 2210.0,
+      "cancel": {
+        "ref": "779be4207a",
+        "started": true,
+        "writes": 1,
+        "metadata": 2,
+        "binary": 1,
+        "closed_without_finish": true
+      }
+    },
+    "asr": {
+      "model": "qwen3-asr-flash-realtime",
+      "code": "OK",
+      "ref": "ca93b9224f",
+      "partials": 10,
+      "matched": true,
+      "server_vad": {
+        "ref": "1bcdb76c4b",
+        "partials": 10,
+        "matched": true
+      }
+    },
+    "llm": {
+      "model": "qwen4-35b-a3b",
+      "code": "OK",
+      "http": 200,
+      "ref": "3e0de20463",
+      "finish": "stop",
+      "tool": {
+        "http": 200,
+        "ref": "4955ee569b",
+        "finish": "tool_calls",
+        "valid": true
+      }
+    }
+  }
+}

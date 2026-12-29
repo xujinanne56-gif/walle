@@ -1,0 +1,5 @@
+{
+  "name":"瓦力语音","short_name":"瓦力语音","lang":"zh-CN","start_url":"/",
+  "display":"standalone","background_color":"#f6f8f6","theme_color":"#f6f8f6",
+  "icons":[{"src":"/mark.svg","sizes":"any","type":"image/svg+xml"}]
+}

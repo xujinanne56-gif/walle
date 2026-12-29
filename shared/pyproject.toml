@@ -1,0 +1,19 @@
+[project]
+name = "walle-shared"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["aiohttp==3.14.5"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["shared", "shared.providers"]
+package-dir = {shared = "."}
+
+[tool.setuptools.package-data]
+shared = ["knowledge/*.md", "prompts/*.md"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]

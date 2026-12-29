@@ -1,0 +1,5 @@
+# .env 仅服务端，文件权限 0600
+DASHSCOPE_API_KEY=
+DASHSCOPE_WORKSPACE_ID=
+DASHSCOPE_BASE_URL=
+# 仅回环，关闭原声与正文日志，模型和音色由 baseline.json 固定

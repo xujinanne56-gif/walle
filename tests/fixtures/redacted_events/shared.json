@@ -1,0 +1,35 @@
+{
+  "checked_at": 1798515602,
+  "suite": "shared",
+  "results": {
+    "tts": {
+      "model": "qwen-audio-3.1-tts-flash",
+      "code": "OK",
+      "ref": "31abeda841",
+      "started": true,
+      "writes": 2,
+      "finish_sent": true,
+      "metadata": 13,
+      "binary": 9,
+      "first_ms": 563,
+      "finished": true,
+      "samples": 89520,
+      "peak": 21551,
+      "duration_ms": 3730.0
+    },
+    "asr": {
+      "model": "qwen3-asr-flash-realtime",
+      "code": "OK",
+      "matched": true,
+      "ref": "127673508d",
+      "partials": 10
+    },
+    "llm": {
+      "model": "qwen4-35b-a3b",
+      "code": "OK",
+      "http": 200,
+      "ref": "3661e057c8",
+      "finish": "stop"
+    }
+  }
+}

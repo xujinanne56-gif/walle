@@ -1,0 +1,13 @@
+.runtime/
+.venv/
+logs/
+*.py[co]
+__pycache__/
+.env*
+*.pem
+*.key
+.codex-prompt.md
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.codex-dev-prompt.md
